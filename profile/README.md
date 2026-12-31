@@ -49,6 +49,10 @@ super-api-ctl sync
 - **Hosted Console** — Manage domains, API keys, projects, and sessions with OAuth 2.1 PKCE at [console.super-api.cloud](https://console.super-api.cloud).
 - **CLI & Polyglot SDKs** — Official `super-api-ctl` binaries and SDKs for TypeScript, Python, Go, Rust, Kotlin/JVM, and Ruby.
 
+## Enterprise
+
+Need **Federated VPC Enclaves** to keep secrets and PII inside your own VPC over an outbound encrypted tunnel (port 443, zero inbound firewall holes)? Contact [sales@super-api.cloud](mailto:sales@super-api.cloud).
+
 ## Ecosystem
 
 | Resource | Description |
