@@ -51,7 +51,7 @@ super-api-ctl sync
 
 ## Enterprise
 
-Need **Federated VPC Enclaves** to keep secrets and PII inside your own VPC over an outbound encrypted tunnel (port 443, zero inbound firewall holes)? Contact [sales@super-api.cloud](mailto:sales@super-api.cloud).
+Need **On-Prem / Self-Hosted** deployment or **Federated VPC Enclaves** to keep secrets and PII inside your own VPC over an outbound encrypted tunnel (port 443, zero inbound firewall holes)? Contact [sales@super-api.cloud](mailto:sales@super-api.cloud).
 
 ## Ecosystem
 
