@@ -11,7 +11,7 @@
     <a href="https://super-api.net">Website</a> ·
     <a href="https://console.super-api.cloud">Console</a> ·
     <a href="https://install.super-api.net">CLI Installer</a> ·
-    <a href="https://github.com/geoffsee/super-api/releases">Releases</a>
+    <a href="https://github.com/super-api-cloud/super-api/releases">Releases</a>
   </p>
 </div>
 
@@ -71,7 +71,7 @@ gateway:
 | Resource | Description |
 | --- | --- |
 | [`super-api-cloud`](https://github.com/super-api-cloud) | GitHub organization for SUPER-API |
-| [`geoffsee/super-api`](https://github.com/geoffsee/super-api) | Public `super-api-ctl` CLI releases and installer scripts |
+| [`super-api-cloud/super-api`](https://github.com/super-api-cloud/super-api) | Public `super-api-ctl` CLI releases and polyglot SDK (Rust, TypeScript, Python, Go, Kotlin, Ruby) |
 | [`install.super-api.net`](https://install.super-api.net) | Cross-platform remote installer (`macOS`, `Linux`, `Windows`) |
 | [`console.super-api.cloud`](https://console.super-api.cloud) | Hosted Workbench UI and remote MCP endpoint |
 | [`super-api.net`](https://super-api.net) | Marketing site and contact |
